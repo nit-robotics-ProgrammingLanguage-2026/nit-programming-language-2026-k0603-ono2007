@@ -2,19 +2,20 @@
 
 int main(void)
 {
-    int n;
-    int i;
-    int sum = 0;
-    scanf("%d", &n);
-    if (n <= 0)
+    long long n;
+    long long sum;
+
+    scanf("%lld", &n);
+
+    if (n < 0)
     {
         printf("NG");
         return 0;
     }
-    for (i = 1; i <= n; i++)
-    {
-        sum += i;
-    }
-    printf("%d", sum);
+
+    sum = n * (n + 1) / 2;
+
+    printf("%lld", sum);
+
     return 0;
 }
